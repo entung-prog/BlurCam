@@ -1,5 +1,4 @@
-# Gesture Blur AI
-
+# Blur Cam
 A simple real-time hand gesture recognition project built with **Python**, **OpenCV**, and **MediaPipe**.
 
 Raise a ✌️ (peace sign) in front of your webcam to enable a blur effect. Remove the gesture to return to the normal camera view.
@@ -33,9 +32,9 @@ screenshots/no blur.png
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gesture-blur-ai.git
+git clone https://github.com/YOUR_USERNAME/blurcam.git
 
-cd gesture-blur-ai
+cd blurcam
 ```
 
 Create a virtual environment:
