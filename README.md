@@ -12,20 +12,13 @@ Raise a ✌️ (peace sign) in front of your webcam to enable a blur effect. Rem
 - 🌫️ Gaussian blur effect
 - ⚡ Runs locally with no model training required
 
-## Demo
-
-> Add a GIF later.
-
-```
-assets/demo.gif
-```
-
 ## Screenshot
 
-> Add a screenshot later.
+> 2 image preview
 
 ```
-screenshots/preview.png
+screenshots/blur.png
+screenshots/no blur.png
 ```
 
 ## Tech Stack
